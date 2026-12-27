@@ -23,7 +23,7 @@
 
 **下面提供两个解决办法：**
 
-- 配置LFS环境。
+- 安装 Git LFS 后，在终端执行 `git lfs install` 完成初始化。
 配置成功后，重新 `git clone` 仓库即可正常获取所有大文件。如果已经克隆，请在仓库目录内执行 `git lfs pull` 来下载文件。
 - 直接下载zip包或者Releases版本
 
